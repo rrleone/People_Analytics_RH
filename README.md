@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 # PEOPLE ANALYTICS RH
 
@@ -28,7 +28,9 @@ O **People Analytics RH** é um laboratório de análise de dados desenvolvido p
 
 O projeto integra preparação e validação de dados com Python, armazenamento e consultas no PostgreSQL, análise com SQL, modelagem e indicadores com DAX e visualização no Power BI.
 
-> **Natureza do projeto:** laboratório educacional com dados fictícios e indicadores simulados. Os resultados não representam uma empresa real.
+> **Natureza do projeto:** laboratório educacional com dados fictícios e indicadores simulados.
+>
+> Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
 
 ## Dashboards
 
@@ -218,11 +220,12 @@ Seu propósito é demonstrar competências técnicas, raciocínio analítico, qu
 ## Autor
 
 **Renato Leone**  
-Analista de Dados | Business Intelligence
+Analista de Dados e BI · IA aplicada a dados
 
+- **Portfólio:** [renatoleone.com.br](https://www.renatoleone.com.br) · [galeria deste projeto](https://www.renatoleone.com.br/people-analytics-rh-galeria-do-projeto)
+- **LinkedIn:** [linkedin.com/in/rrleone](https://www.linkedin.com/in/rrleone)
 - **GitHub:** [github.com/rrleone](https://github.com/rrleone)
-- **Portfólio:** [Renato Leone — Data Analytics & BI](https://sites.google.com/view/renatoleone/)
-- **Repositório:** [People_Analytics_RH](https://github.com/rrleone/People_Analytics_RH)
+- **E-mail:** [rleone@renatoleone.com.br](mailto:rleone@renatoleone.com.br)
 
 ---
 
@@ -231,6 +234,6 @@ Analista de Dados | Business Intelligence
 **PEOPLE ANALYTICS RH**  
 *Dados · Qualidade · Análise · Insights · Decisões*
 
-**RENATO LEONE | DATA ANALYTICS & BUSINESS INTELLIGENCE**
+**RENATO LEONE | ANALISTA DE DADOS E BI · IA APLICADA A DADOS**
 
 </div>
